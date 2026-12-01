@@ -361,6 +361,41 @@ mark { background: #FFD23F; }
 .escena span{display:inline-block;margin:0 3px;animation:nvsalto 3s ease-in-out infinite}
 .escena span:nth-child(2n){animation-delay:.5s}.escena span:nth-child(3n){animation-delay:1s}
 @media (prefers-reduced-motion:reduce){.nv-trineo,.nv-esq span,.escena span{animation:none}.nv-trineo{display:none}}
+
+/* ===== Noche navideña ===== */
+html.nv-noche{--bg:#0d1b33;--card:#16264a;--ink:#eef3fb;--muted:#b3c0d6;--line:#2c4170;--soft:#1f3260;
+ --adm:#7fb2e6;--adm-s:#1c3358;--con:#6fd0b2;--con-s:#16403b;--fin:#f0c768;--fin-s:#40361b;--car:#bb9ee3;--car-s:#33264f;
+ --ok:#6fd0a0;--ok-s:#17402f;--bad:#ff9d8f;--bad-s:#4a2326;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3);color-scheme:dark}
+html.nv-noche body{background:radial-gradient(1.5px 1.5px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 78% 12%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 45% 30%,#cfe3ff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 46%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 26% 62%,#cfe3ff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 64% 78%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 8% 88%,#cfe3ff 50%,transparent 51%),linear-gradient(#08142b,#0f2447 55%,#17315c) fixed;background-color:#0d1b33;color:var(--ink)}
+html.nv-noche .top{background:rgba(9,20,43,.92)}
+html.nv-noche .nav{background:rgba(13,27,54,.96);box-shadow:0 -4px 16px rgba(0,0,0,.4)}
+html.nv-noche .gifthead{color:#ffd76a;text-shadow:0 0 12px rgba(255,215,106,.45)}
+html.nv-noche .escena{background:linear-gradient(to bottom,transparent,#1b3a6b 60%,#e8f1fb);}
+html.nv-noche .letter{background:#fffaf0;color:#1B2634;border-top-color:#B3282D}
+html.nv-noche .letter *{color:inherit}
+html.nv-noche input,html.nv-noche textarea,html.nv-noche select{background:#0f1f3d;color:var(--ink);border-color:var(--line)}
+html.nv-noche .snow i{box-shadow:0 0 6px rgba(190,220,255,.9)}
+html.nv-noche .nv-esq{filter:drop-shadow(0 0 6px rgba(255,255,255,.25))}
+html.nv-noche .wm,html.nv-noche [class*="water"]{opacity:.5}
+
+/* ===== Noche: superficies y textos ===== */
+html.nv-noche .thead p,html.nv-noche dl.gl dd,html.nv-noche .norma .tg,html.nv-noche .tbl th{color:var(--ink)!important}
+html.nv-noche aside.tip .lab{color:#ffd76a!important}
+html.nv-noche .fld input[type="text"],html.nv-noche .fld input[type="date"],html.nv-noche .fld input,html.nv-noche .fld select,html.nv-noche .fld textarea,html.nv-noche input,html.nv-noche textarea,html.nv-noche select{background:#0f1f3d!important;color:var(--ink)!important;border-color:var(--line)!important}
+html.nv-noche .tape,html.nv-noche details.fmt pre,html.nv-noche aside.ex,html.nv-noche aside.tip,html.nv-noche .fm,html.nv-noche .iconbtn,html.nv-noche .pill,html.nv-noche .btn,html.nv-noche h2.sec,html.nv-noche .bar,html.nv-noche .params,html.nv-noche .tabs button,html.nv-noche .cfilter button,html.nv-noche .letters button,html.nv-noche .links a,html.nv-noche .links button,html.nv-noche details.fmt[open] summary{background:var(--card)!important;color:var(--ink)!important}
+html.nv-noche .btn.pri,html.nv-noche .tabs button[aria-pressed="true"],html.nv-noche .cfilter button[aria-pressed="true"],html.nv-noche .letters button[aria-pressed="true"],html.nv-noche .tact .btn[aria-pressed="true"]{background:#eef3fb!important;color:#0d1b33!important}
+html.nv-noche .toast{background:#eef3fb!important;color:#0d1b33!important}
+html.nv-noche .kpis b,html.nv-noche .norma .tg,html.nv-noche mark{color:#2B2250!important}
+html.nv-noche .norma .tg{background:#ffd76a!important}
+html.nv-noche mark{background:#ffd76a!important}
+html.nv-noche .nav button[aria-current="page"]{color:#fff!important}
+html.nv-noche .hero h1 span{color:#ff7ab6!important}
+html.nv-noche .tape .head .v{color:#ffd76a!important}
+html.nv-noche .letter .sig{color:#E8409A!important}
+html.nv-noche .tbl th{background:var(--as,var(--soft))!important}
+
+/* noche: encabezado de calculadoras */
+html.nv-noche .thead[style*="E8EDF2"]{--as:var(--soft)!important}
 </style></head><body>
 <header class="top"><div class="wrap"><button class="brand" id="brand" aria-label="Ir al inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="28" height="22" rx="4" fill="#fff" stroke="#1B2634" stroke-width="1.8"/><path d="M2 12h28" stroke="#1B2634" stroke-width="1.8"/><rect x="2" y="3" width="10" height="5" rx="2" fill="#3F6E9E"/><rect x="11" y="3" width="10" height="5" rx="2" fill="#3F8C78"/><rect x="20" y="3" width="10" height="5" rx="2" fill="#B3822C"/><path d="M8 20h16M8 24h10" stroke="#1B2634" stroke-width="1.8" stroke-linecap="round"/></svg>Kit del Técnico</button><span class="sp"></span><button class="iconbtn" id="libbtn" aria-label="Mi libreta"><svg class="ic" viewBox="0 0 24 24"><path d="M5 3h14v18l-4-3-3 3-3-3-4 3z"/><path d="M9 8h6M9 12h6"/></svg></button></div></header>
 <nav class="nav" id="nav" aria-label="Secciones"></nav>
@@ -2967,6 +3002,7 @@ if (typeof module !== 'undefined') module.exports = { CALCS, DEFAULTS, num, cop,
       const g = i % 5 === 0, sz = g ? 10 + Math.random() * 10 : 3 + Math.random() * 4;
       f += '<i class="' + (g ? 'g' : '') + '" style="left:' + (Math.random() * 98).toFixed(1) + '%;' + (g ? 'font-size:' + sz.toFixed(0) + 'px;' : 'width:' + sz.toFixed(1) + 'px;height:' + sz.toFixed(1) + 'px;') + 'animation-duration:' + (9 + Math.random() * 10).toFixed(1) + 's;animation-delay:-' + (Math.random() * 18).toFixed(1) + 's;--dx:' + Math.round(-45 + Math.random() * 90) + 'px">' + (g ? '❄' : '') + '</i>';
     }
+    document.documentElement.classList.add('nv-noche');
     const d = document.createElement('div'); d.id = 'nv'; d.setAttribute('aria-hidden', 'true');
     d.innerHTML = '<div class="garland"></div><div class="snow">' + f + '</div>' +
       '<div class="nv-trineo"><em>✨</em>🛷🎅<b>🦌</b><b>🦌</b></div>' +
