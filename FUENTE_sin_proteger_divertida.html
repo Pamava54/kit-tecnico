@@ -3080,7 +3080,7 @@ if (typeof module !== 'undefined') module.exports = { CALCS, DEFAULTS, num, cop,
     else if (r === 'glosario') { html = vGlosario(); after = bindGlosario; }
     else if (r === 'libreta') html = vLibreta();
     else if (r === 'params') { html = vParams(); after = bindParams; }
-    else if (r === 'carta') html = vCarta();
+    else if (r === 'carta') html = navidadActiva() ? vRegalo() : vCarta();
     else if (r === 'mas') html = vMas();
     else if (/^pensum/.test(r)) html = vPensum(r.slice(7));
     else if (/^buscar=/.test(r)) html = vBuscar(r.slice(7));
